@@ -1,0 +1,15 @@
+{
+    "version": "0.1.0",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/ovsec/resumelang/releases/download/v0.1.0/resumelang_0.1.0_windows_amd64.zip",
+            "bin": [
+                "resumelang.exe"
+            ],
+            "hash": "4210d08d028c8ac36a6e55c5291d74afa30274970d1200bc80f637359c2d6d33"
+        }
+    },
+    "homepage": "https://resumelang.dev",
+    "license": "MIT",
+    "description": "Resume DSL compiler and live editor."
+}
